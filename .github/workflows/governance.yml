@@ -1,0 +1,21 @@
+name: Pull request governance
+
+on:
+  pull_request:
+    types: [opened, reopened, edited, synchronize, ready_for_review]
+
+permissions: {}
+
+jobs:
+  preflight:
+    permissions:
+      contents: read
+      issues: read
+    uses: wibb36/.github/.github/workflows/preflight-v2.yml@516fd3766d5555f768769af51bbe85be9656b50c
+    with:
+      enforce: true
+
+  title:
+    permissions:
+      pull-requests: read
+    uses: wibb36/.github/.github/workflows/conventional-commits.yml@516fd3766d5555f768769af51bbe85be9656b50c
