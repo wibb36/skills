@@ -1,0 +1,1 @@
+These experimental skills are disabled by default. Do not select a package from the topic of a request. Apply a local skill only when the user explicitly requests that skill by name or path for the current task. Do not install, register or synchronize packages.
